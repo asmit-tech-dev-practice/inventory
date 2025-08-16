@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports Items Allocation System for Admin</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#inventory">Inventory</a></li>
+                <li><a href="#requests">Requests</a></li>
+                <li><a href="#notifications">Notifications</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="dashboard">
+            <h1>Dashboard</h1>
+            <div class="dashboard-container">
+                <div class="card">
+                    <h2>Total Items: <span id="total-items">0</span></h2>
+                </div>
+                <div class="card">
+                    <h2>Total Borrowed: <span id="total-borrowed">0</span></h2>
+                </div>
+                <div class="card">
+                    <h2>Total Available: <span id="total-available">0</span></h2>
+                </div>
+            </div>
+        </section>
+        <section id="inventory">
+            <h1>Inventory</h1>
+            <table id="inventory-table">
+                <thead>
+                    <tr>
+                        <th>Item Name</th>
+                        <th>Quantity</th>
+                        <th>Condition</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="inventory-tbody">
+                    <!-- inventory items will be displayed here -->
+                </tbody>
+            </table>
+            <button id="add-item-btn">Add Item</button>
+        </section>
+        <section id="requests">
+            <h1>Requests</h1>
+            <table id="requests-table">
+                <thead>
+                    <tr>
+                        <th>Student Name</th>
+                        <th>Item Name</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="requests-tbody">
+                    <!-- requests will be displayed here -->
+                </tbody>
+            </table>
+        </section>
+        <section id="notifications">
+            <h1>Notifications</h1>
+            <ul id="notifications-list">
+                <!-- notifications will be displayed here -->
+            </ul>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
+
+
